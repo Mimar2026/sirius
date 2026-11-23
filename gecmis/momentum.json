@@ -2020,7 +2020,7 @@
           "lot": 4.0458,
           "tutar": 1013.18,
           "skor": 97.47,
-          "stop_bildirildi": false,
+          "stop_bildirildi": true,
           "hedef_bildirildi": false
         },
         {
