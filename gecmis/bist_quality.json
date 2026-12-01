@@ -752,7 +752,118 @@
           "hedef_bildirildi": false
         }
       ],
-      "kayit_zamani": "2026-11-01 05:16:46"
+      "kayit_zamani": "2026-11-01 05:16:46",
+      "onceki_ay_performans": {
+        "portfoy_yeni_deger": 36501.72,
+        "portfoy_giris_deger": 38209.72,
+        "aylik_getiri_pct": -4.47,
+        "hisse_detaylari": [
+          {
+            "sembol": "BIMAS",
+            "giris_fiyat": 347.5,
+            "son_fiyat": 370.75,
+            "getiri_pct": 6.69,
+            "giris_tutar": 7641.94,
+            "yeni_deger": 8153.24,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "ENJSA",
+            "giris_fiyat": 105.5,
+            "son_fiyat": 105.8,
+            "getiri_pct": 0.28,
+            "giris_tutar": 7641.95,
+            "yeni_deger": 7663.68,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "GMTAS",
+            "giris_fiyat": 55.15,
+            "son_fiyat": 44.2,
+            "getiri_pct": -19.85,
+            "giris_tutar": 7641.94,
+            "yeni_deger": 6124.64,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "AHGAZ",
+            "giris_fiyat": 46.06,
+            "son_fiyat": 43.24,
+            "getiri_pct": -6.12,
+            "giris_tutar": 7641.94,
+            "yeni_deger": 7174.07,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "TUPRS",
+            "giris_fiyat": 343.5,
+            "son_fiyat": 332.0,
+            "getiri_pct": -3.35,
+            "giris_tutar": 7641.95,
+            "yeni_deger": 7386.1,
+            "durum": "OK",
+            "supheli": false
+          }
+        ]
+      }
+    },
+    {
+      "tarih": "2026-11-30",
+      "ay_adi": "Aralik 2026",
+      "portfoy_buyuklugu": 36501.73,
+      "pozisyon_yuzde": 20,
+      "hisseler": [
+        {
+          "sembol": "BIMAS",
+          "giris_fiyat": 370.75,
+          "lot": 19.6908,
+          "tutar": 7300.35,
+          "skor": 94.05,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "ENJSA",
+          "giris_fiyat": 105.8,
+          "lot": 69.0014,
+          "tutar": 7300.35,
+          "skor": 93.45,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "AHGAZ",
+          "giris_fiyat": 43.24,
+          "lot": 168.8332,
+          "tutar": 7300.35,
+          "skor": 97.62,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "TUPRS",
+          "giris_fiyat": 332.0,
+          "lot": 21.989,
+          "tutar": 7300.35,
+          "skor": 94.49,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "GMTAS",
+          "giris_fiyat": 44.2,
+          "lot": 165.1662,
+          "tutar": 7300.35,
+          "skor": 96.43,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        }
+      ],
+      "kayit_zamani": "2026-12-01 05:17:02"
     }
   ]
 }
