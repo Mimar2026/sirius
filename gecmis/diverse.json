@@ -2079,7 +2079,213 @@
           "hedef_bildirildi": false
         }
       ],
-      "kayit_zamani": "2026-11-01 05:02:39"
+      "kayit_zamani": "2026-11-01 05:02:39",
+      "onceki_ay_performans": {
+        "portfoy_yeni_deger": 8838.39,
+        "portfoy_giris_deger": 9607.07,
+        "aylik_getiri_pct": -8.0,
+        "hisse_detaylari": [
+          {
+            "sembol": "MRNA",
+            "giris_fiyat": 221.72,
+            "son_fiyat": 243.8000030517578,
+            "getiri_pct": 9.96,
+            "giris_tutar": 960.71,
+            "yeni_deger": 1056.39,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "CRL",
+            "giris_fiyat": 359.41,
+            "son_fiyat": 346.6400146484375,
+            "getiri_pct": -3.55,
+            "giris_tutar": 960.7,
+            "yeni_deger": 926.57,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "MPC",
+            "giris_fiyat": 444.73,
+            "son_fiyat": 371.6400146484375,
+            "getiri_pct": -16.43,
+            "giris_tutar": 960.71,
+            "yeni_deger": 802.82,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "CRWD",
+            "giris_fiyat": 250.43,
+            "son_fiyat": 235.24000549316406,
+            "getiri_pct": -6.07,
+            "giris_tutar": 960.7,
+            "yeni_deger": 902.43,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "PSX",
+            "giris_fiyat": 282.83,
+            "son_fiyat": 245.9199981689453,
+            "getiri_pct": -13.05,
+            "giris_tutar": 960.72,
+            "yeni_deger": 835.34,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "VLO",
+            "giris_fiyat": 399.66,
+            "son_fiyat": 339.6499938964844,
+            "getiri_pct": -15.02,
+            "giris_tutar": 960.7,
+            "yeni_deger": 816.45,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "RVTY",
+            "giris_fiyat": 157.0,
+            "son_fiyat": 153.86000061035156,
+            "getiri_pct": -2.0,
+            "giris_tutar": 960.71,
+            "yeni_deger": 941.5,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "HPE",
+            "giris_fiyat": 55.09,
+            "son_fiyat": 44.650001525878906,
+            "getiri_pct": -18.95,
+            "giris_tutar": 960.71,
+            "yeni_deger": 778.65,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "EXPD",
+            "giris_fiyat": 198.85,
+            "son_fiyat": 199.14999389648438,
+            "getiri_pct": 0.15,
+            "giris_tutar": 960.7,
+            "yeni_deger": 962.15,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "NTAP",
+            "giris_fiyat": 199.18,
+            "son_fiyat": 169.1999969482422,
+            "getiri_pct": -15.05,
+            "giris_tutar": 960.7,
+            "yeni_deger": 816.1,
+            "durum": "OK",
+            "supheli": false
+          }
+        ]
+      }
+    },
+    {
+      "tarih": "2026-11-30",
+      "ay_adi": "Aralik 2026",
+      "portfoy_buyuklugu": 8838.54,
+      "pozisyon_yuzde": 10,
+      "hisseler": [
+        {
+          "sembol": "MRNA",
+          "giris_fiyat": 243.8,
+          "lot": 3.6253,
+          "tutar": 883.85,
+          "skor": 100.0,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "OKTA",
+          "giris_fiyat": 216.2,
+          "lot": 4.0881,
+          "tutar": 883.85,
+          "skor": 99.22,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "CRL",
+          "giris_fiyat": 346.64,
+          "lot": 2.5498,
+          "tutar": 883.85,
+          "skor": 97.6,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "RVTY",
+          "giris_fiyat": 153.86,
+          "lot": 5.7445,
+          "tutar": 883.85,
+          "skor": 95.0,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "SWK",
+          "giris_fiyat": 110.13,
+          "lot": 8.0256,
+          "tutar": 883.85,
+          "skor": 93.57,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "BBY",
+          "giris_fiyat": 102.75,
+          "lot": 8.602,
+          "tutar": 883.85,
+          "skor": 92.27,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "MSI",
+          "giris_fiyat": 546.75,
+          "lot": 1.6166,
+          "tutar": 883.85,
+          "skor": 91.03,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "HAS",
+          "giris_fiyat": 112.06,
+          "lot": 7.8873,
+          "tutar": 883.85,
+          "skor": 90.9,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "EG",
+          "giris_fiyat": 430.8,
+          "lot": 2.0517,
+          "tutar": 883.85,
+          "skor": 90.06,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "AIZ",
+          "giris_fiyat": 324.03,
+          "lot": 2.7277,
+          "tutar": 883.85,
+          "skor": 89.8,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        }
+      ],
+      "kayit_zamani": "2026-12-01 05:02:46"
     }
   ]
 }
