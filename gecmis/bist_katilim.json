@@ -273,7 +273,118 @@
           "hedef_bildirildi": false
         }
       ],
-      "kayit_zamani": "2026-11-01 05:07:15"
+      "kayit_zamani": "2026-11-01 05:07:15",
+      "onceki_ay_performans": {
+        "portfoy_yeni_deger": 31046.23,
+        "portfoy_giris_deger": 31218.28,
+        "aylik_getiri_pct": -0.55,
+        "hisse_detaylari": [
+          {
+            "sembol": "GMTAS",
+            "giris_fiyat": 55.15,
+            "son_fiyat": 44.2,
+            "getiri_pct": -19.85,
+            "giris_tutar": 6243.65,
+            "yeni_deger": 5003.98,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "TKFEN",
+            "giris_fiyat": 191.4,
+            "son_fiyat": 187.0,
+            "getiri_pct": -2.3,
+            "giris_tutar": 6243.66,
+            "yeni_deger": 6100.13,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "AHGAZ",
+            "giris_fiyat": 46.06,
+            "son_fiyat": 43.24,
+            "getiri_pct": -6.12,
+            "giris_tutar": 6243.65,
+            "yeni_deger": 5861.39,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "CELHA",
+            "giris_fiyat": 24.04,
+            "son_fiyat": 30.98,
+            "getiri_pct": 28.87,
+            "giris_tutar": 6243.65,
+            "yeni_deger": 8046.1,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "TUPRS",
+            "giris_fiyat": 343.5,
+            "son_fiyat": 332.0,
+            "getiri_pct": -3.35,
+            "giris_tutar": 6243.66,
+            "yeni_deger": 6034.63,
+            "durum": "OK",
+            "supheli": false
+          }
+        ]
+      }
+    },
+    {
+      "tarih": "2026-11-30",
+      "ay_adi": "Aralik 2026",
+      "portfoy_buyuklugu": 31046.56,
+      "pozisyon_yuzde": 20,
+      "hisseler": [
+        {
+          "sembol": "BAHKM",
+          "giris_fiyat": 221.1,
+          "lot": 28.0837,
+          "tutar": 6209.31,
+          "skor": 100.0,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "CELHA",
+          "giris_fiyat": 30.98,
+          "lot": 200.4297,
+          "tutar": 6209.31,
+          "skor": 99.4,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "AHGAZ",
+          "giris_fiyat": 43.24,
+          "lot": 143.6011,
+          "tutar": 6209.31,
+          "skor": 97.62,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "TKFEN",
+          "giris_fiyat": 187.0,
+          "lot": 33.2049,
+          "tutar": 6209.31,
+          "skor": 97.17,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "GMTAS",
+          "giris_fiyat": 44.2,
+          "lot": 140.4822,
+          "tutar": 6209.31,
+          "skor": 96.43,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        }
+      ],
+      "kayit_zamani": "2026-12-01 05:06:59"
     }
   ]
 }
