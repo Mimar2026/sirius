@@ -344,7 +344,7 @@
           "lot": 28.0837,
           "tutar": 6209.31,
           "skor": 100.0,
-          "stop_bildirildi": false,
+          "stop_bildirildi": true,
           "hedef_bildirildi": false
         },
         {
