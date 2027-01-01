@@ -384,7 +384,118 @@
           "hedef_bildirildi": false
         }
       ],
-      "kayit_zamani": "2026-12-01 05:14:34"
+      "kayit_zamani": "2026-12-01 05:14:34",
+      "onceki_ay_performans": {
+        "portfoy_yeni_deger": 52390.49,
+        "portfoy_giris_deger": 51576.76,
+        "aylik_getiri_pct": 1.58,
+        "hisse_detaylari": [
+          {
+            "sembol": "BAHKM",
+            "giris_fiyat": 221.1,
+            "son_fiyat": 165.8,
+            "getiri_pct": -25.01,
+            "giris_tutar": 10315.35,
+            "yeni_deger": 7735.35,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "CELHA",
+            "giris_fiyat": 30.98,
+            "son_fiyat": 33.0,
+            "getiri_pct": 6.52,
+            "giris_tutar": 10315.35,
+            "yeni_deger": 10987.95,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "AHGAZ",
+            "giris_fiyat": 43.24,
+            "son_fiyat": 51.8,
+            "getiri_pct": 19.8,
+            "giris_tutar": 10315.35,
+            "yeni_deger": 12357.43,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "ENERY",
+            "giris_fiyat": 14.57,
+            "son_fiyat": 17.59,
+            "getiri_pct": 20.73,
+            "giris_tutar": 10315.35,
+            "yeni_deger": 12453.47,
+            "durum": "OK",
+            "supheli": false
+          },
+          {
+            "sembol": "AKFIS",
+            "giris_fiyat": 16.19,
+            "son_fiyat": 13.9,
+            "getiri_pct": -14.14,
+            "giris_tutar": 10315.35,
+            "yeni_deger": 8856.29,
+            "durum": "OK",
+            "supheli": false
+          }
+        ]
+      }
+    },
+    {
+      "tarih": "2026-12-31",
+      "ay_adi": "Ocak 2027",
+      "portfoy_buyuklugu": 52391.67,
+      "pozisyon_yuzde": 20,
+      "hisseler": [
+        {
+          "sembol": "RTALB",
+          "giris_fiyat": 5.54,
+          "lot": 1891.396,
+          "tutar": 10478.33,
+          "skor": 98.48,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "CELHA",
+          "giris_fiyat": 33.0,
+          "lot": 317.5253,
+          "tutar": 10478.33,
+          "skor": 98.24,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "ENERY",
+          "giris_fiyat": 17.59,
+          "lot": 595.6984,
+          "tutar": 10478.33,
+          "skor": 98.18,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "OZYSR",
+          "giris_fiyat": 17.15,
+          "lot": 610.9816,
+          "tutar": 10478.33,
+          "skor": 98.06,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        },
+        {
+          "sembol": "KLSYN",
+          "giris_fiyat": 17.6,
+          "lot": 595.3599,
+          "tutar": 10478.33,
+          "skor": 97.45,
+          "stop_bildirildi": false,
+          "hedef_bildirildi": false
+        }
+      ],
+      "kayit_zamani": "2027-01-01 05:20:22"
     }
   ]
 }
